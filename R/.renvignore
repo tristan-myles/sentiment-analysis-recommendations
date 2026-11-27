@@ -1,0 +1,6 @@
+# orderly run copies and outputs
+archive/
+.outpack/
+draft/
+# model outputs
+src/process_sentiment_results/results/
