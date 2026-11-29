@@ -1,0 +1,2 @@
+timestamp,function_name,wall_time_seconds,cpu_time_seconds,input_file
+2025-04-26 10:17:16,main,326.687989811999,65.541917547,/home/tristan/gh-repos/imperial-phd/src/analysis/sentiment/prompting/huggingface/complete_cv_dataset.xlsx
