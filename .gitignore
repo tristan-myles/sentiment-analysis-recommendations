@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LoRA adapters
+python/src/prompting/huggingface/model_weights/
+
+# orderly run archive, drafts and metadata
+R/archive/
+R/draft/
+R/.outpack/
+
+# report outputs written when a script is run outside orderly
+R/src/*/outputs/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
