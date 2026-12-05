@@ -61,7 +61,7 @@ R/        results -> processed results -> task per RQ -> paper's tables, figures
 ```
 
 - [`python/README.md`](python/README.md): setup and how to run each model
-- [`R/README.md`](R/README.md): setup and how the analysis pipeline fits together
+- [`R/README.md`](R/README.md): setup and how to run the analysis pipeline
 - [`dataset/README.md`](dataset/README.md): the released, annotated tweet dataset
 
 ## Contact
