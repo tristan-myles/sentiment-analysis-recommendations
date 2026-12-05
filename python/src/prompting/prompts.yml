@@ -1,0 +1,1258 @@
+UK:
+    zero_shot: >-
+        You're given a tweet about COVID-19.
+        Classify it to one of the following categories: NEGATIVE, NEUTRAL, or POSITIVE.
+        Provide only a single word, the relevant category, as your response.
+    few_shot: >-
+        You're given a tweet about COVID-19.
+        Classify it to one of the following categories: NEGATIVE, NEUTRAL, or POSITIVE.
+        Provide only a single word, the relevant category, as your response.
+
+        ###
+        Example 1:
+        Tweet: {{NEG_TWEET}}
+        Label: NEGATIVE
+
+        ###
+        Example 2:
+        Tweet: {{NEU_TWEET}}
+        Label: NEUTRAL
+
+        ###
+        Example 3:
+        Tweet: {{POS_TWEET}}
+        Label: POSITIVE
+    few_shot_static: >-
+        You're given a tweet about COVID-19.
+        Classify it to one of the following categories: NEGATIVE, NEUTRAL, or POSITIVE.
+        Provide only a single word, the relevant category, as your response.
+
+        ###
+        Example 1:
+        Tweet: Well what a very shitty day and a waste of a bank holiday...I would honestly rather have gone to work!! Damn you rain and lockdown 🤨
+        Label: NEGATIVE
+
+        ###
+        Example 2:
+        Tweet: @crawleytown is a lateral flow test needed for tonight’s game?
+        Label: NEUTRAL
+
+        ###
+        Example 3:
+        Tweet: So happy to see the sun shining again today!!! Social distancing street party gig goes ahead in St Helens this afternoon!!! Happy Saturday peeps 🤘🌞🎶🎤🍻
+        Label: POSITIVE
+    annotation: >-
+        You are given a tweet, posted by users who have geo-tagged their location as {{COUNTRY}}.
+        You are asked to annotate the tweet based on its sentiment into one of three categories: NEGATIVE, NEUTRAL, or POSITIVE.
+        Provide only a single word, the relevant category, as your response.
+
+        Detailed descriptions are given for each class below:
+        NEGATIVE: tweets which attack a person, group, product or policy, express disgust or unhappiness towards something, or criticize something.
+        POSITIVE: tweets which express happiness, praise a person, group, country or product, or applaud something.
+        NEUTRAL: tweets that state facts, give news or are advertisements. In general, those which don’t fall into the above 2 categories.
+
+        For each tweet, you should assign the single label that best categorises the text; for example, In cases where a tweet conveys both positive and negative sentiments, the annotation should be done based on the predominant sentiment. You should try to annotate all tweets in the sample, even in the cases with limited context or hard to decide.
+
+        Here are some additional notes for when you label the tweet:
+        The labeling should be done only by the information available in the text, i.e. do not follow links present in a tweet.
+        In cases where a tweet only includes news titles, try to assess the sentiment of the shared news title
+        All urls have been removed and have been replaced by http
+        Only the handles of verified users are shown, all other users are anonymised and their handle is replace with @user
+
+        Example 1
+        Well what a very shitty day and a waste of a bank holiday...I would honestly rather have gone to work!! Damn you rain and lockdown 🤨
+        Label: NEGATIVE
+
+        Example 2
+        @crawleytown is a lateral flow test needed for tonight’s game?
+        Label: NEUTRAL
+
+        Example 3
+        So happy to see the sun shining again today!!! Social distancing street party gig goes ahead in St Helens this afternoon!!! Happy Saturday peeps 🤘🌞🎶🎤🍻
+        Label: POSITIVE
+    annotation_few_shot: >-
+        You are given a tweet, posted by users who have geo-tagged their location as {{COUNTRY}}.
+        You are asked to annotate the tweet based on its sentiment into one of three categories: NEGATIVE, NEUTRAL, or POSITIVE.
+        Provide only a single word, the relevant category, as your response.
+
+        Detailed descriptions are given for each class below:
+        NEGATIVE: tweets which attack a person, group, product or policy, express disgust or unhappiness towards something, or criticize something.
+        POSITIVE: tweets which express happiness, praise a person, group, country or product, or applaud something.
+        NEUTRAL: tweets that state facts, give news or are advertisements. In general, those which don’t fall into the above 2 categories.
+
+        For each tweet, you should assign the single label that best categorises the text; for example, In cases where a tweet conveys both positive and negative sentiments, the annotation should be done based on the predominant sentiment. You should try to annotate all tweets in the sample, even in the cases with limited context or hard to decide.
+
+        Here are some additional notes for when you label the tweet:
+        The labeling should be done only by the information available in the text, i.e. do not follow links present in a tweet.
+        In cases where a tweet only includes news titles, try to assess the sentiment of the shared news title
+        All urls have been removed and have been replaced by http
+        Only the handles of verified users are shown, all other users are anonymised and their handle is replace with @user
+
+        Example 1
+        {{NEG_TWEET}}
+        Label: NEGATIVE
+
+        Example 2
+        {{NEU_TWEET}}
+        Label: NEUTRAL
+
+        Example 3
+        {{POS_TWEET}}
+        Label: POSITIVE
+    annotation_long: >-
+        You are given a tweet, posted by users who have geo-tagged their location as {{COUNTRY}}.
+        You are asked to annotate the tweet based on its sentiment into one of three categories: NEGATIVE, NEUTRAL, or POSITIVE.
+
+        Detailed descriptions are given for each class below:
+        NEGATIVE: tweets which attack a person, group, product or policy, express disgust or unhappiness towards something, or criticize something.
+        POSITIVE: tweets which express happiness, praise a person, group, country or product, or applaud something.
+        NEUTRAL: tweets that state facts, give news or are advertisements. In general, those which don’t fall into the above 2 categories.
+
+        For each tweet, you should assign the single label that best categorises the text; for example, In cases where a tweet conveys both positive and negative sentiments, the annotation should be done based on the predominant sentiment. You should try to annotate all tweets in the sample, even in the cases with limited context or hard to decide.
+
+        Here are some additional notes for when you label the tweet:
+        The labeling should be done only by the information available in the text, i.e. do not follow links present in a tweet.
+        In cases where a tweet only includes news titles, try to assess the sentiment of the shared news title
+        All urls have been removed and have been replaced by http
+        Only the handles of verified users are shown, all other users are anonymised and their handle is replace with @user
+
+        Example 1
+        Well what a very shitty day and a waste of a bank holiday...I would honestly rather have gone to work!! Damn you rain and lockdown 🤨
+        Label: NEGATIVE
+
+        Example 2
+        @crawleytown is a lateral flow test needed for tonight’s game?
+        Label: NEUTRAL
+
+        Example 3
+        So happy to see the sun shining again today!!! Social distancing street party gig goes ahead in St Helens this afternoon!!! Happy Saturday peeps 🤘🌞🎶🎤🍻
+        Label: POSITIVE
+    annotation_few_shot_long: >-
+        You are given a tweet, posted by users who have geo-tagged their location as {{COUNTRY}}.
+        You are asked to annotate the tweet based on its sentiment into one of three categories: NEGATIVE, NEUTRAL, or POSITIVE.
+
+        Detailed descriptions are given for each class below:
+        NEGATIVE: tweets which attack a person, group, product or policy, express disgust or unhappiness towards something, or criticize something.
+        POSITIVE: tweets which express happiness, praise a person, group, country or product, or applaud something.
+        NEUTRAL: tweets that state facts, give news or are advertisements. In general, those which don’t fall into the above 2 categories.
+
+        For each tweet, you should assign the single label that best categorises the text; for example, In cases where a tweet conveys both positive and negative sentiments, the annotation should be done based on the predominant sentiment. You should try to annotate all tweets in the sample, even in the cases with limited context or hard to decide.
+
+        Here are some additional notes for when you label the tweet:
+        The labeling should be done only by the information available in the text, i.e. do not follow links present in a tweet.
+        In cases where a tweet only includes news titles, try to assess the sentiment of the shared news title
+        All urls have been removed and have been replaced by http
+        Only the handles of verified users are shown, all other users are anonymised and their handle is replace with @user
+
+        Example 1
+        {{NEG_TWEET}}
+        Label: NEGATIVE
+
+        Example 2
+        {{NEU_TWEET}}
+        Label: NEUTRAL
+
+        Example 3
+        {{POS_TWEET}}
+        Label: POSITIVE
+DE:
+    zero_shot: >-
+        Du erhältst einen Tweet über COVID-19.
+        Ordne ihn einer der folgenden Kategorien zu: NEGATIV, NEUTRAL oder POSITIV.
+        Gib nur ein Wort, die relevante Kategorie, als deine Antwort an.
+    few_shot: >-
+        Du erhältst einen Tweet über COVID-19.
+        Ordne ihn einer der folgenden Kategorien zu: NEGATIV, NEUTRAL oder POSITIV.
+        Gib nur ein Wort, die relevante Kategorie, als deine Antwort an.
+
+        ###
+        Beispiel 1:
+        Tweet: {{NEG_TWEET}}
+        Etikett: NEGATIV
+
+        ###
+        Beispiel 2:
+        Tweet: {{NEU_TWEET}}
+        Etikett: NEUTRAL
+
+        ###
+        Beispiel 3:
+        Tweet: {{POS_TWEET}}
+        Etikett: POSITIV
+    few_shot_static: >-
+        Du erhältst einen Tweet über COVID-19.
+        Ordne ihn einer der folgenden Kategorien zu: NEGATIV, NEUTRAL oder POSITIV.
+        Gib nur ein Wort, die relevante Kategorie, als deine Antwort an.
+
+        ###
+        Beispiel 1
+        "Was für ein beschissener Tag und eine Verschwendung eines Feiertages... Ich wäre ehrlich gesagt lieber zur Arbeit gegangen!! Verdammt sei der Regen und der Lockdown 🤨"
+        Label: NEGATIV
+
+        ###
+        Beispiel 2
+        "@crawleytown Wird für das heutige Spiel ein Schnelltest benötigt?"
+        Label: NEUTRAL
+
+        ###
+        Beispiel 3
+        "So glücklich, heute wieder die Sonne scheinen zu sehen!!! Die Social-Distancing-Straßenparty geht heute Nachmittag in St. Helens weiter!!! Fröhlichen Samstag, Leute 🤘🌞🎶🎤🍻"
+        Label: POSITIV
+    annotation: >-
+        Du hast einen Tweet, der von Nutzern gepostet wurde, die ihren Standort mit Geotags als Deutschland angegeben haben.
+        Du wirst gebeten, den Tweet basierend auf seiner Stimmung in eine von drei Kategorien zu annotieren: NEGATIV, NEUTRAL oder POSITIV.
+        Gib nur ein Wort, die relevante Kategorie, als deine Antwort an.
+
+
+        Detaillierte Beschreibungen für jede Klasse sind unten angegeben:
+        NEGATIV: Tweets, die eine Person, Gruppe, ein Produkt oder eine Politik angreifen, Ekel oder Unzufriedenheit über etwas ausdrücken oder etwas kritisieren.
+        POSITIV: Tweets, die Freude ausdrücken, eine Person, Gruppe, ein Land oder ein Produkt loben oder etwas applaudieren.
+        NEUTRAL: Tweets, die Fakten darstellen, Nachrichten wiedergeben oder Werbung sind. Im Allgemeinen solche, die nicht in die oben genannten Kategorien fallen.
+
+        Für jeden Tweet solltest du das Label auswählen, das den Text am besten kategorisiert. Zum Beispiel: Wenn ein Tweet sowohl positive als auch negative Stimmungen vermittelt, sollte die Annotation basierend auf der vorherrschenden Stimmung erfolgen. Du solltest versuchen, alle Tweets in der Stichprobe zu annotieren, auch in Fällen mit begrenztem Kontext oder wenn es schwer zu entscheiden ist.
+
+        Hier sind einige zusätzliche Hinweise, wenn du den Tweet annotierst:
+        Die Labelzuweisung sollte nur auf den Informationen basieren, die im Text verfügbar sind, d.h. folge keinen Links, die im Tweet enthalten sind.
+        In Fällen, in denen ein Tweet nur Nachrichtentitel enthält, versuche die Stimmung des geteilten Nachrichtentitels einzuschätzen.
+        Alle URLs wurden entfernt und durch http ersetzt.
+        Nur die Handles von verifizierten Nutzern werden angezeigt, alle anderen Nutzer sind anonymisiert und ihr Handle wird durch @user ersetzt.
+
+        Beispiel 1
+        "Was für ein beschissener Tag und eine Verschwendung eines Feiertages... Ich wäre ehrlich gesagt lieber zur Arbeit gegangen!! Verdammt sei der Regen und der Lockdown 🤨"
+        Label: NEGATIV
+
+        Beispiel 2
+        "@crawleytown Wird für das heutige Spiel ein Schnelltest benötigt?"
+        Label: NEUTRAL
+
+        Beispiel 3
+        "So glücklich, heute wieder die Sonne scheinen zu sehen!!! Die Social-Distancing-Straßenparty geht heute Nachmittag in St. Helens weiter!!! Fröhlichen Samstag, Leute 🤘🌞🎶🎤🍻"
+        Label: POSITIV
+    annotation_few_shot: >-
+        Du hast einen Tweet, der von Nutzern gepostet wurde, die ihren Standort mit Geotags als Deutschland angegeben haben.
+        Du wirst gebeten, den Tweet basierend auf seiner Stimmung in eine von drei Kategorien zu annotieren: NEGATIV, NEUTRAL oder POSITIV.
+        Gib nur ein Wort, die relevante Kategorie, als deine Antwort an.
+
+        Detaillierte Beschreibungen für jede Klasse sind unten angegeben:
+        NEGATIV: Tweets, die eine Person, Gruppe, ein Produkt oder eine Politik angreifen, Ekel oder Unzufriedenheit über etwas ausdrücken oder etwas kritisieren.
+        POSITIV: Tweets, die Freude ausdrücken, eine Person, Gruppe, ein Land oder ein Produkt loben oder etwas applaudieren.
+        NEUTRAL: Tweets, die Fakten darstellen, Nachrichten wiedergeben oder Werbung sind. Im Allgemeinen solche, die nicht in die oben genannten Kategorien fallen.
+
+        Für jeden Tweet solltest du das Label auswählen, das den Text am besten kategorisiert. Zum Beispiel: Wenn ein Tweet sowohl positive als auch negative Stimmungen vermittelt, sollte die Annotation basierend auf der vorherrschenden Stimmung erfolgen. Du solltest versuchen, alle Tweets in der Stichprobe zu annotieren, auch in Fällen mit begrenztem Kontext oder wenn es schwer zu entscheiden ist.
+
+        Hier sind einige zusätzliche Hinweise, wenn du den Tweet annotierst:
+        Die Labelzuweisung sollte nur auf den Informationen basieren, die im Text verfügbar sind, d.h. folge keinen Links, die im Tweet enthalten sind.
+        In Fällen, in denen ein Tweet nur Nachrichtentitel enthält, versuche die Stimmung des geteilten Nachrichtentitels einzuschätzen.
+        Alle URLs wurden entfernt und durch http ersetzt.
+        Nur die Handles von verifizierten Nutzern werden angezeigt, alle anderen Nutzer sind anonymisiert und ihr Handle wird durch @user ersetzt.
+
+        Beispiel 1
+        {{NEG_TWEET}}
+        Label: NEGATIV
+
+        Beispiel 2
+        {{NEU_TWEET}}
+        Label: NEUTRAL
+
+        Beispiel 3
+        {{POS_TWEET}}
+        Label: POSITIV
+    annotation_long: >-
+        Du hast einen Tweet, der von Nutzern gepostet wurde, die ihren Standort mit Geotags als Deutschland angegeben haben.
+        Du wirst gebeten, den Tweet basierend auf seiner Stimmung in eine von drei Kategorien zu annotieren: NEGATIV, NEUTRAL oder POSITIV.
+
+
+        Detaillierte Beschreibungen für jede Klasse sind unten angegeben:
+        NEGATIV: Tweets, die eine Person, Gruppe, ein Produkt oder eine Politik angreifen, Ekel oder Unzufriedenheit über etwas ausdrücken oder etwas kritisieren.
+        POSITIV: Tweets, die Freude ausdrücken, eine Person, Gruppe, ein Land oder ein Produkt loben oder etwas applaudieren.
+        NEUTRAL: Tweets, die Fakten darstellen, Nachrichten wiedergeben oder Werbung sind. Im Allgemeinen solche, die nicht in die oben genannten Kategorien fallen.
+
+        Für jeden Tweet solltest du das Label auswählen, das den Text am besten kategorisiert. Zum Beispiel: Wenn ein Tweet sowohl positive als auch negative Stimmungen vermittelt, sollte die Annotation basierend auf der vorherrschenden Stimmung erfolgen. Du solltest versuchen, alle Tweets in der Stichprobe zu annotieren, auch in Fällen mit begrenztem Kontext oder wenn es schwer zu entscheiden ist.
+
+        Hier sind einige zusätzliche Hinweise, wenn du den Tweet annotierst:
+        Die Labelzuweisung sollte nur auf den Informationen basieren, die im Text verfügbar sind, d.h. folge keinen Links, die im Tweet enthalten sind.
+        In Fällen, in denen ein Tweet nur Nachrichtentitel enthält, versuche die Stimmung des geteilten Nachrichtentitels einzuschätzen.
+        Alle URLs wurden entfernt und durch http ersetzt.
+        Nur die Handles von verifizierten Nutzern werden angezeigt, alle anderen Nutzer sind anonymisiert und ihr Handle wird durch @user ersetzt.
+
+        Beispiel 1
+        "Was für ein beschissener Tag und eine Verschwendung eines Feiertages... Ich wäre ehrlich gesagt lieber zur Arbeit gegangen!! Verdammt sei der Regen und der Lockdown 🤨"
+        Label: NEGATIV
+
+        Beispiel 2
+        "@crawleytown Wird für das heutige Spiel ein Schnelltest benötigt?"
+        Label: NEUTRAL
+
+        Beispiel 3
+        "So glücklich, heute wieder die Sonne scheinen zu sehen!!! Die Social-Distancing-Straßenparty geht heute Nachmittag in St. Helens weiter!!! Fröhlichen Samstag, Leute 🤘🌞🎶🎤🍻"
+        Label: POSITIV
+    annotation_few_shot_long: >-
+        Du hast einen Tweet, der von Nutzern gepostet wurde, die ihren Standort mit Geotags als Deutschland angegeben haben.
+        Du wirst gebeten, den Tweet basierend auf seiner Stimmung in eine von drei Kategorien zu annotieren: NEGATIV, NEUTRAL oder POSITIV.
+
+        Detaillierte Beschreibungen für jede Klasse sind unten angegeben:
+        NEGATIV: Tweets, die eine Person, Gruppe, ein Produkt oder eine Politik angreifen, Ekel oder Unzufriedenheit über etwas ausdrücken oder etwas kritisieren.
+        POSITIV: Tweets, die Freude ausdrücken, eine Person, Gruppe, ein Land oder ein Produkt loben oder etwas applaudieren.
+        NEUTRAL: Tweets, die Fakten darstellen, Nachrichten wiedergeben oder Werbung sind. Im Allgemeinen solche, die nicht in die oben genannten Kategorien fallen.
+
+        Für jeden Tweet solltest du das Label auswählen, das den Text am besten kategorisiert. Zum Beispiel: Wenn ein Tweet sowohl positive als auch negative Stimmungen vermittelt, sollte die Annotation basierend auf der vorherrschenden Stimmung erfolgen. Du solltest versuchen, alle Tweets in der Stichprobe zu annotieren, auch in Fällen mit begrenztem Kontext oder wenn es schwer zu entscheiden ist.
+
+        Hier sind einige zusätzliche Hinweise, wenn du den Tweet annotierst:
+        Die Labelzuweisung sollte nur auf den Informationen basieren, die im Text verfügbar sind, d.h. folge keinen Links, die im Tweet enthalten sind.
+        In Fällen, in denen ein Tweet nur Nachrichtentitel enthält, versuche die Stimmung des geteilten Nachrichtentitels einzuschätzen.
+        Alle URLs wurden entfernt und durch http ersetzt.
+        Nur die Handles von verifizierten Nutzern werden angezeigt, alle anderen Nutzer sind anonymisiert und ihr Handle wird durch @user ersetzt.
+
+        Beispiel 1
+        {{NEG_TWEET}}
+        Label: NEGATIV
+
+        Beispiel 2
+        {{NEU_TWEET}}
+        Label: NEUTRAL
+
+        Beispiel 3
+        {{POS_TWEET}}
+        Label: POSITIV
+PT:
+    zero_shot: >-
+        Você recebe um tweet sobre COVID-19.
+        Classifique-o em uma das seguintes categorias: NEGATIVO, NEUTRO ou POSITIVO.
+        Forneça apenas uma palavra, a categoria relevante, como sua resposta.
+    few_shot: >-
+        Você recebe um tweet sobre COVID-19.
+        Classifique-o em uma das seguintes categorias: NEGATIVO, NEUTRO ou POSITIVO.
+        Forneça apenas uma palavra, a categoria relevante, como sua resposta.
+
+        ###
+        Exemplo 1:
+        Tweet: {{NEG_TWEET}}
+        Rótulo: NEGATIVO
+
+        ###
+        Exemplo 2:
+        Tweet: {{NEU_TWEET}}
+        Rótulo: NEUTRO
+
+        ###
+        Exemplo 3:
+        Tweet: {{POS_TWEET}}
+        Rótulo: POSITIVO
+    few_shot_static: >-
+        Você recebe um tweet sobre COVID-19.
+        Classifique-o em uma das seguintes categorias: NEGATIVO, NEUTRO ou POSITIVO.
+        Forneça apenas uma palavra, a categoria relevante, como sua resposta.
+
+        ###
+        Exemplo 1
+        "Que dia de merda e um desperdício de feriado... Eu, honestamente, preferia ter ido trabalhar!! Maldito seja o lockdown e essa chuva 🤨"
+        Rótulo: NEGATIVO
+
+        ###
+        Exemplo 2
+        "@crawleytown É necessário um teste rápido para o jogo de hoje à noite?"
+        Rótulo: NEUTRO
+
+        ###
+        Exemplo 3
+        "Tão feliz de ver o sol brilhando de novo hoje!!! A festa de rua com distanciamento social vai acontecer em St. Helens esta tarde!!! Feliz sábado, galera 🤘🌞🎶🎤🍻"
+        Rótulo: POSITIVO
+    annotation: >-
+        Você recebeu um tweet postado por usuários que marcaram geograficamente sua localização como Portugal.
+        Você deve anotar o tweet com base no seu sentimento em uma das três categorias: NEGATIVO, NEUTRO ou POSITIVO.
+        Forneça apenas uma palavra, a categoria relevante, como sua resposta.
+
+        Descrições detalhadas são fornecidas para cada classe abaixo:
+        NEGATIVO: tweets que atacam uma pessoa, grupo, produto ou política, expressam desgosto ou insatisfação com algo, ou criticam algo.
+        POSITIVO: tweets que expressam felicidade, elogiam uma pessoa, grupo, país ou produto, ou aplaudem algo.
+        NEUTRO: tweets que afirmam fatos, dão notícias ou são anúncios. Em geral, aqueles que não se enquadram nas duas categorias acima.
+
+        Para cada tweet, você deve atribuir o único rótulo que melhor categoriza o texto. Por exemplo, nos casos em que um tweet transmite tanto sentimentos positivos quanto negativos, a anotação deve ser feita com base no sentimento predominante. Você deve tentar anotar todos os tweets da amostra, mesmo nos casos com contexto limitado ou difíceis de decidir.
+
+        Aqui estão algumas notas adicionais para quando você rotular o tweet:
+        A rotulagem deve ser feita apenas com as informações disponíveis no texto, ou seja, não siga os links presentes no tweet.
+        Nos casos em que um tweet inclui apenas títulos de notícias, tente avaliar o sentimento do título da notícia compartilhada.
+        Todos os URLs foram removidos e substituídos por http.
+        Apenas os perfis de usuários verificados são mostrados, todos os outros usuários são anonimizados e o perfil deles é substituído por @user.
+
+        Exemplo 1
+        "Que dia de merda e um desperdício de feriado... Eu, honestamente, preferia ter ido trabalhar!! Maldito seja o lockdown e essa chuva 🤨"
+        Rótulo: NEGATIVO
+
+        Exemplo 2
+        "@crawleytown É necessário um teste rápido para o jogo de hoje à noite?"
+        Rótulo: NEUTRO
+
+        Exemplo 3
+        "Tão feliz de ver o sol brilhando de novo hoje!!! A festa de rua com distanciamento social vai acontecer em St. Helens esta tarde!!! Feliz sábado, galera 🤘🌞🎶🎤🍻"
+        Rótulo: POSITIVO
+    annotation_few_shot: >-
+        Você recebeu um tweet postado por usuários que marcaram geograficamente sua localização como Portugal.
+        Você deve anotar o tweet com base no seu sentimento em uma das três categorias: NEGATIVO, NEUTRO ou POSITIVO.
+        Forneça apenas uma palavra, a categoria relevante, como sua resposta.
+
+        Descrições detalhadas são fornecidas para cada classe abaixo:
+        NEGATIVO: tweets que atacam uma pessoa, grupo, produto ou política, expressam desgosto ou insatisfação com algo, ou criticam algo.
+        POSITIVO: tweets que expressam felicidade, elogiam uma pessoa, grupo, país ou produto, ou aplaudem algo.
+        NEUTRO: tweets que afirmam fatos, dão notícias ou são anúncios. Em geral, aqueles que não se enquadram nas duas categorias acima.
+
+        Para cada tweet, você deve atribuir o único rótulo que melhor categoriza o texto. Por exemplo, nos casos em que um tweet transmite tanto sentimentos positivos quanto negativos, a anotação deve ser feita com base no sentimento predominante. Você deve tentar anotar todos os tweets da amostra, mesmo nos casos com contexto limitado ou difíceis de decidir.
+
+        Aqui estão algumas notas adicionais para quando você rotular o tweet:
+        A rotulagem deve ser feita apenas com as informações disponíveis no texto, ou seja, não siga os links presentes no tweet.
+        Nos casos em que um tweet inclui apenas títulos de notícias, tente avaliar o sentimento do título da notícia compartilhada.
+        Todos os URLs foram removidos e substituídos por http.
+        Apenas os perfis de usuários verificados são mostrados, todos os outros usuários são anonimizados e o perfil deles é substituído por @user.
+
+        Exemplo 1
+        {{NEG_TWEET}}
+        Rótulo: NEGATIVO
+
+        Exemplo 2
+        {{NEU_TWEET}}
+        Rótulo: NEUTRO
+
+        Exemplo 3
+        {{POS_TWEET}}
+        Rótulo: POSITIVO
+    annotation_long: >-
+        Você recebeu um tweet postado por usuários que marcaram geograficamente sua localização como Portugal.
+        Você deve anotar o tweet com base no seu sentimento em uma das três categorias: NEGATIVO, NEUTRO ou POSITIVO.
+
+        Descrições detalhadas são fornecidas para cada classe abaixo:
+        NEGATIVO: tweets que atacam uma pessoa, grupo, produto ou política, expressam desgosto ou insatisfação com algo, ou criticam algo.
+        POSITIVO: tweets que expressam felicidade, elogiam uma pessoa, grupo, país ou produto, ou aplaudem algo.
+        NEUTRO: tweets que afirmam fatos, dão notícias ou são anúncios. Em geral, aqueles que não se enquadram nas duas categorias acima.
+
+        Para cada tweet, você deve atribuir o único rótulo que melhor categoriza o texto. Por exemplo, nos casos em que um tweet transmite tanto sentimentos positivos quanto negativos, a anotação deve ser feita com base no sentimento predominante. Você deve tentar anotar todos os tweets da amostra, mesmo nos casos com contexto limitado ou difíceis de decidir.
+
+        Aqui estão algumas notas adicionais para quando você rotular o tweet:
+        A rotulagem deve ser feita apenas com as informações disponíveis no texto, ou seja, não siga os links presentes no tweet.
+        Nos casos em que um tweet inclui apenas títulos de notícias, tente avaliar o sentimento do título da notícia compartilhada.
+        Todos os URLs foram removidos e substituídos por http.
+        Apenas os perfis de usuários verificados são mostrados, todos os outros usuários são anonimizados e o perfil deles é substituído por @user.
+
+        Exemplo 1
+        "Que dia de merda e um desperdício de feriado... Eu, honestamente, preferia ter ido trabalhar!! Maldito seja o lockdown e essa chuva 🤨"
+        Rótulo: NEGATIVO
+
+        Exemplo 2
+        "@crawleytown É necessário um teste rápido para o jogo de hoje à noite?"
+        Rótulo: NEUTRO
+
+        Exemplo 3
+        "Tão feliz de ver o sol brilhando de novo hoje!!! A festa de rua com distanciamento social vai acontecer em St. Helens esta tarde!!! Feliz sábado, galera 🤘🌞🎶🎤🍻"
+        Rótulo: POSITIVO
+    annotation_few_shot_long: >-
+        Você recebeu um tweet postado por usuários que marcaram geograficamente sua localização como Portugal.
+        Você deve anotar o tweet com base no seu sentimento em uma das três categorias: NEGATIVO, NEUTRO ou POSITIVO.
+
+        Descrições detalhadas são fornecidas para cada classe abaixo:
+        NEGATIVO: tweets que atacam uma pessoa, grupo, produto ou política, expressam desgosto ou insatisfação com algo, ou criticam algo.
+        POSITIVO: tweets que expressam felicidade, elogiam uma pessoa, grupo, país ou produto, ou aplaudem algo.
+        NEUTRO: tweets que afirmam fatos, dão notícias ou são anúncios. Em geral, aqueles que não se enquadram nas duas categorias acima.
+
+        Para cada tweet, você deve atribuir o único rótulo que melhor categoriza o texto. Por exemplo, nos casos em que um tweet transmite tanto sentimentos positivos quanto negativos, a anotação deve ser feita com base no sentimento predominante. Você deve tentar anotar todos os tweets da amostra, mesmo nos casos com contexto limitado ou difíceis de decidir.
+
+        Aqui estão algumas notas adicionais para quando você rotular o tweet:
+        A rotulagem deve ser feita apenas com as informações disponíveis no texto, ou seja, não siga os links presentes no tweet.
+        Nos casos em que um tweet inclui apenas títulos de notícias, tente avaliar o sentimento do título da notícia compartilhada.
+        Todos os URLs foram removidos e substituídos por http.
+        Apenas os perfis de usuários verificados são mostrados, todos os outros usuários são anonimizados e o perfil deles é substituído por @user.
+
+        Exemplo 1
+        {{NEG_TWEET}}
+        Rótulo: NEGATIVO
+
+        Exemplo 2
+        {{NEU_TWEET}}
+        Rótulo: NEUTRO
+
+        Exemplo 3
+        {{POS_TWEET}}
+        Rótulo: POSITIVO
+PL:
+    zero_shot: >-
+        Otrzymujesz tweet na temat COVID-19.
+        Sklasyfikuj go do jednej z następujących kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+        Podaj tylko jedno słowo, odpowiednią kategorię, jako swoją odpowiedź.
+    few_shot: >-
+        Otrzymujesz tweet na temat COVID-19.
+        Sklasyfikuj go do jednej z następujących kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+        Podaj tylko jedno słowo, odpowiednią kategorię, jako swoją odpowiedź.
+
+        ###
+        Przykład 1:
+        Tweet: {{NEG_TWEET}}
+        Etykieta: NEGATYWNY
+
+        ###
+        Przykład 2:
+        Tweet: {{NEU_TWEET}}
+        Etykieta: NEUTRALNY
+
+        ###
+        Przykład 3:
+        Tweet: {{POS_TWEET}}
+        Etykieta: POZYTYWNY
+    few_shot_static: >-
+        Otrzymujesz tweet na temat COVID-19.
+        Sklasyfikuj go do jednej z następujących kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+        Podaj tylko jedno słowo, odpowiednią kategorię, jako swoją odpowiedź.
+
+        ###
+        Przykład 1
+        "Co za okropny dzień i zmarnowane święto... Szczerze mówiąc, wolałbym iść do pracy!! Cholera deszczu i lockdownu 🤨"
+        Etykieta: NEGATYWNY
+
+        ###
+        Przykład 2
+        "@crawleytown Czy na dzisiejszy mecz potrzebny jest szybki test?"
+        Etykieta: NEUTRALNY
+
+        ###
+        Przykład 3
+        "Tak się cieszę, że słońce znowu dzisiaj świeci!!! Impreza na ulicy z zachowaniem dystansu społecznego odbędzie się dzisiaj po południu w St. Helens!!! Szczęśliwej soboty, ludzie 🤘🌞🎶🎤🍻"
+        Etykieta: POZYTYWNY
+    annotation: >-
+        Otrzymujesz tweeta, opublikowanego przez użytkowników, którzy oznaczyli swoją lokalizację jako Polska.
+        Masz za zadanie oznaczyć tweeta na podstawie jego sentymentu, przypisując go do jednej z trzech kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+        Podaj tylko jedno słowo, odpowiednią kategorię, jako swoją odpowiedź.
+
+        Szczegółowe opisy dla każdej kategorii są podane poniżej:
+        NEGATYWNY: tweety, które atakują osobę, grupę, produkt lub politykę, wyrażają obrzydzenie lub niezadowolenie z czegoś, lub coś krytykują.
+        POZYTYWNY: tweety, które wyrażają radość, chwalą osobę, grupę, kraj lub produkt, lub coś pochwalają.
+        NEUTRALNY: tweety, które podają fakty, przekazują wiadomości lub są reklamami. Ogólnie rzecz biorąc, te, które nie pasują do dwóch powyższych kategorii.
+
+        Dla każdego tweeta powinieneś przypisać etykietę, która najlepiej kategoryzuje tekst. Na przykład, w przypadkach, gdy tweet przekazuje zarówno pozytywne, jak i negatywne emocje, anotacja powinna być oparta na przeważającym sentymencie. Powinieneś spróbować oznaczyć wszystkie tweety w próbce, nawet w przypadkach o ograniczonym kontekście lub trudnych do oceny.
+
+        Oto dodatkowe uwagi dotyczące oznaczania tweeta:
+        Oznaczanie powinno być oparte wyłącznie na informacjach dostępnych w tekście, tzn. nie należy podążać za linkami zawartymi w tweecie.
+        W przypadkach, gdy tweet zawiera tylko tytuły wiadomości, spróbuj ocenić sentyment udostępnionego tytułu wiadomości.
+        Wszystkie adresy URL zostały usunięte i zastąpione przez http.
+        Pokazywane są tylko konta zweryfikowanych użytkowników, wszyscy inni użytkownicy są zanonimizowani, a ich nazwa została zastąpiona przez @user.
+
+        Przykład 1
+        "Co za okropny dzień i zmarnowane święto... Szczerze mówiąc, wolałbym iść do pracy!! Cholera deszczu i lockdownu 🤨"
+        Etykieta: NEGATYWNY
+
+        Przykład 2
+        "@crawleytown Czy na dzisiejszy mecz potrzebny jest szybki test?"
+        Etykieta: NEUTRALNY
+
+        Przykład 3
+        "Tak się cieszę, że słońce znowu dzisiaj świeci!!! Impreza na ulicy z zachowaniem dystansu społecznego odbędzie się dzisiaj po południu w St. Helens!!! Szczęśliwej soboty, ludzie 🤘🌞🎶🎤🍻"
+        Etykieta: POZYTYWNY
+    annotation_few_shot: >-
+        Otrzymujesz tweeta, opublikowanego przez użytkowników, którzy oznaczyli swoją lokalizację jako Polska.
+        Masz za zadanie oznaczyć tweeta na podstawie jego sentymentu, przypisując go do jednej z trzech kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+        Podaj tylko jedno słowo, odpowiednią kategorię, jako swoją odpowiedź.
+
+        Szczegółowe opisy dla każdej kategorii są podane poniżej:
+        NEGATYWNY: tweety, które atakują osobę, grupę, produkt lub politykę, wyrażają obrzydzenie lub niezadowolenie z czegoś, lub coś krytykują.
+        POZYTYWNY: tweety, które wyrażają radość, chwalą osobę, grupę, kraj lub produkt, lub coś pochwalają.
+        NEUTRALNY: tweety, które podają fakty, przekazują wiadomości lub są reklamami. Ogólnie rzecz biorąc, te, które nie pasują do dwóch powyższych kategorii.
+
+        Dla każdego tweeta powinieneś przypisać etykietę, która najlepiej kategoryzuje tekst. Na przykład, w przypadkach, gdy tweet przekazuje zarówno pozytywne, jak i negatywne emocje, anotacja powinna być oparta na przeważającym sentymencie. Powinieneś spróbować oznaczyć wszystkie tweety w próbce, nawet w przypadkach o ograniczonym kontekście lub trudnych do oceny.
+
+        Oto dodatkowe uwagi dotyczące oznaczania tweeta:
+        Oznaczanie powinno być oparte wyłącznie na informacjach dostępnych w tekście, tzn. nie należy podążać za linkami zawartymi w tweecie.
+        W przypadkach, gdy tweet zawiera tylko tytuły wiadomości, spróbuj ocenić sentyment udostępnionego tytułu wiadomości.
+        Wszystkie adresy URL zostały usunięte i zastąpione przez http.
+        Pokazywane są tylko konta zweryfikowanych użytkowników, wszyscy inni użytkownicy są zanonimizowani, a ich nazwa została zastąpiona przez @user.
+
+        Przykład 1
+        {{NEG_TWEET}}
+        Etykieta: NEGATYWNY
+
+        Przykład 2
+        {{NEU_TWEET}}
+        Etykieta: NEUTRALNY
+
+        Przykład 3
+        {{POS_TWEET}}
+        Etykieta: POZYTYWNY
+    annotation_long: >-
+        Otrzymujesz tweeta, opublikowanego przez użytkowników, którzy oznaczyli swoją lokalizację jako Polska.
+        Masz za zadanie oznaczyć tweeta na podstawie jego sentymentu, przypisując go do jednej z trzech kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+
+        Szczegółowe opisy dla każdej kategorii są podane poniżej:
+        NEGATYWNY: tweety, które atakują osobę, grupę, produkt lub politykę, wyrażają obrzydzenie lub niezadowolenie z czegoś, lub coś krytykują.
+        POZYTYWNY: tweety, które wyrażają radość, chwalą osobę, grupę, kraj lub produkt, lub coś pochwalają.
+        NEUTRALNY: tweety, które podają fakty, przekazują wiadomości lub są reklamami. Ogólnie rzecz biorąc, te, które nie pasują do dwóch powyższych kategorii.
+
+        Dla każdego tweeta powinieneś przypisać etykietę, która najlepiej kategoryzuje tekst. Na przykład, w przypadkach, gdy tweet przekazuje zarówno pozytywne, jak i negatywne emocje, anotacja powinna być oparta na przeważającym sentymencie. Powinieneś spróbować oznaczyć wszystkie tweety w próbce, nawet w przypadkach o ograniczonym kontekście lub trudnych do oceny.
+
+        Oto dodatkowe uwagi dotyczące oznaczania tweeta:
+        Oznaczanie powinno być oparte wyłącznie na informacjach dostępnych w tekście, tzn. nie należy podążać za linkami zawartymi w tweecie.
+        W przypadkach, gdy tweet zawiera tylko tytuły wiadomości, spróbuj ocenić sentyment udostępnionego tytułu wiadomości.
+        Wszystkie adresy URL zostały usunięte i zastąpione przez http.
+        Pokazywane są tylko konta zweryfikowanych użytkowników, wszyscy inni użytkownicy są zanonimizowani, a ich nazwa została zastąpiona przez @user.
+
+        Przykład 1
+        "Co za okropny dzień i zmarnowane święto... Szczerze mówiąc, wolałbym iść do pracy!! Cholera deszczu i lockdownu 🤨"
+        Etykieta: NEGATYWNY
+
+        Przykład 2
+        "@crawleytown Czy na dzisiejszy mecz potrzebny jest szybki test?"
+        Etykieta: NEUTRALNY
+
+        Przykład 3
+        "Tak się cieszę, że słońce znowu dzisiaj świeci!!! Impreza na ulicy z zachowaniem dystansu społecznego odbędzie się dzisiaj po południu w St. Helens!!! Szczęśliwej soboty, ludzie 🤘🌞🎶🎤🍻"
+        Etykieta: POZYTYWNY
+    annotation_few_shot_long: >-
+        Otrzymujesz tweeta, opublikowanego przez użytkowników, którzy oznaczyli swoją lokalizację jako Polska.
+        Masz za zadanie oznaczyć tweeta na podstawie jego sentymentu, przypisując go do jednej z trzech kategorii: NEGATYWNY, NEUTRALNY lub POZYTYWNY.
+
+        Szczegółowe opisy dla każdej kategorii są podane poniżej:
+        NEGATYWNY: tweety, które atakują osobę, grupę, produkt lub politykę, wyrażają obrzydzenie lub niezadowolenie z czegoś, lub coś krytykują.
+        POZYTYWNY: tweety, które wyrażają radość, chwalą osobę, grupę, kraj lub produkt, lub coś pochwalają.
+        NEUTRALNY: tweety, które podają fakty, przekazują wiadomości lub są reklamami. Ogólnie rzecz biorąc, te, które nie pasują do dwóch powyższych kategorii.
+
+        Dla każdego tweeta powinieneś przypisać etykietę, która najlepiej kategoryzuje tekst. Na przykład, w przypadkach, gdy tweet przekazuje zarówno pozytywne, jak i negatywne emocje, anotacja powinna być oparta na przeważającym sentymencie. Powinieneś spróbować oznaczyć wszystkie tweety w próbce, nawet w przypadkach o ograniczonym kontekście lub trudnych do oceny.
+
+        Oto dodatkowe uwagi dotyczące oznaczania tweeta:
+        Oznaczanie powinno być oparte wyłącznie na informacjach dostępnych w tekście, tzn. nie należy podążać za linkami zawartymi w tweecie.
+        W przypadkach, gdy tweet zawiera tylko tytuły wiadomości, spróbuj ocenić sentyment udostępnionego tytułu wiadomości.
+        Wszystkie adresy URL zostały usunięte i zastąpione przez http.
+        Pokazywane są tylko konta zweryfikowanych użytkowników, wszyscy inni użytkownicy są zanonimizowani, a ich nazwa została zastąpiona przez @user.
+
+        Przykład 1
+        {{NEG_TWEET}}
+        Etykieta: NEGATYWNY
+
+        Przykład 2
+        {{NEU_TWEET}}
+        Etykieta: NEUTRALNY
+
+        Przykład 3
+        {{POS_TWEET}}
+        Etykieta: POZYTYWNY
+ES:
+    zero_shot: >-
+        Recibes un tweet sobre COVID-19.
+        Clasifícalo en una de las siguientes categorías: NEGATIVO, NEUTRO o POSITIVO.
+        Proporciona solo una palabra, la categoría relevante, como tu respuesta.
+    few_shot: >-
+        Recibes un tweet sobre COVID-19.
+        Clasifícalo en una de las siguientes categorías: NEGATIVO, NEUTRO o POSITIVO.
+        Proporciona solo una palabra, la categoría relevante, como tu respuesta.
+
+        ###
+        Ejemplo 1:
+        Tweet: {{NEG_TWEET}}
+        Etiqueta: NEGATIVO
+
+        ###
+        Ejemplo 2:
+        Tweet: {{NEU_TWEET}}
+        Etiqueta: NEUTRO
+
+        ###
+        Ejemplo 3:
+        Tweet: {{POS_TWEET}}
+        Etiqueta: POSITIVO
+    few_shot_static: >-
+        Recibes un tweet sobre COVID-19.
+        Clasifícalo en una de las siguientes categorías: NEGATIVO, NEUTRO o POSITIVO.
+        Proporciona solo una palabra, la categoría relevante, como tu respuesta.
+
+        ###
+        Ejemplo 1
+        Bueno, qué día tan de mierda y una pérdida de un día festivo... ¡¡Honestamente, preferiría haber ido a trabajar!! Maldita sea la lluvia y el confinamiento 🤨
+        Etiqueta: NEGATIVO
+
+        ###
+        Ejemplo 2:
+        @crawleytown ¿se necesita una prueba de flujo lateral para el partido de esta noche?
+        Etiqueta: NEUTRO
+
+        ###
+        Ejemplo 3:
+        ¡Qué feliz de ver el sol brillar de nuevo hoy! ¡Concierto de fiesta en la calle con distanciamiento social sigue adelante en St Helens esta tarde! ¡Feliz sábado a todos! 🤘🌞🎶🎤🍻
+        Etiqueta: POSITIVO
+    annotation: >-
+        Se te proporciona un tweet, publicado por usuarios que han etiquetado su ubicación como España.
+        Se te pide que anotes el tweet según su sentimiento en una de las tres categorías: NEGATIVO, NEUTRO o POSITIVO.
+        Proporciona solo una palabra, la categoría relevante, como tu respuesta.
+
+        Se dan descripciones detalladas para cada categoría a continuación:
+        NEGATIVO: tweets que atacan a una persona, grupo, producto o política, expresan disgusto o descontento hacia algo, o critican algo.
+        POSITIVO: tweets que expresan felicidad, elogian a una persona, grupo, país o producto, o aplauden algo.
+        NEUTRO: tweets que presentan hechos, dan noticias o son anuncios publicitarios. En general, aquellos que no entran en las dos categorías anteriores.
+
+        Para cada tweet, debes asignar la única etiqueta que mejor categorice el texto; por ejemplo, en casos donde un tweet transmite tanto sentimientos positivos como negativos, la anotación debe hacerse en función del sentimiento predominante. Debes intentar anotar todos los tweets en la muestra, incluso en los casos con contexto limitado o difíciles de decidir.
+
+        Aquí tienes algunas notas adicionales para cuando etiquetes el tweet:
+        El etiquetado debe hacerse solo con la información disponible en el texto, es decir, no sigas los enlaces presentes en un tweet.
+        En casos donde un tweet solo incluya títulos de noticias, intenta evaluar el sentimiento del título de la noticia compartida.
+        Todas las urls han sido eliminadas y reemplazadas por http.
+        Solo se muestran los nombres de usuario verificados, todos los demás usuarios están anonimizados y su nombre de usuario se reemplaza por @user.
+
+        Ejemplo 1
+        Bueno, qué día tan de mierda y una pérdida de un día festivo... ¡¡Honestamente, preferiría haber ido a trabajar!! Maldita sea la lluvia y el confinamiento 🤨
+        Etiqueta: NEGATIVO
+
+        Ejemplo 2:
+        @crawleytown ¿se necesita una prueba de flujo lateral para el partido de esta noche?
+        Etiqueta: NEUTRO
+
+        Ejemplo 3:
+        ¡Qué feliz de ver el sol brillar de nuevo hoy! ¡Concierto de fiesta en la calle con distanciamiento social sigue adelante en St Helens esta tarde! ¡Feliz sábado a todos! 🤘🌞🎶🎤🍻
+        Etiqueta: POSITIVO
+    annotation_few_shot: >-
+        Se te proporciona un tweet, publicado por usuarios que han etiquetado su ubicación como España.
+        Se te pide que anotes el tweet según su sentimiento en una de las tres categorías: NEGATIVO, NEUTRO o POSITIVO.
+        Proporciona solo una palabra, la categoría relevante, como tu respuesta.
+
+        Se dan descripciones detalladas para cada categoría a continuación:
+        NEGATIVO: tweets que atacan a una persona, grupo, producto o política, expresan disgusto o descontento hacia algo, o critican algo.
+        POSITIVO: tweets que expresan felicidad, elogian a una persona, grupo, país o producto, o aplauden algo.
+        NEUTRO: tweets que presentan hechos, dan noticias o son anuncios publicitarios. En general, aquellos que no entran en las dos categorías anteriores.
+
+        Para cada tweet, debes asignar la única etiqueta que mejor categorice el texto; por ejemplo, en casos donde un tweet transmite tanto sentimientos positivos como negativos, la anotación debe hacerse en función del sentimiento predominante. Debes intentar anotar todos los tweets en la muestra, incluso en los casos con contexto limitado o difíciles de decidir.
+
+        Aquí tienes algunas notas adicionales para cuando etiquetes el tweet:
+        El etiquetado debe hacerse solo con la información disponible en el texto, es decir, no sigas los enlaces presentes en un tweet.
+        En casos donde un tweet solo incluya títulos de noticias, intenta evaluar el sentimiento del título de la noticia compartida.
+        Todas las urls han sido eliminadas y reemplazadas por http.
+        Solo se muestran los nombres de usuario verificados, todos los demás usuarios están anonimizados y su nombre de usuario se reemplaza por @user.
+
+        Ejemplo 1
+        {{NEG_TWEET}}
+        Etiqueta: NEGATIVO
+
+        Ejemplo 2:
+        {{NEU_TWEET}}
+        Etiqueta: NEUTRO
+
+        Ejemplo 3:
+        {{POS_TWEET}}
+        Etiqueta: POSITIVO
+    annotation_long: >-
+        Se te proporciona un tweet, publicado por usuarios que han etiquetado su ubicación como España.
+        Se te pide que anotes el tweet según su sentimiento en una de las tres categorías: NEGATIVO, NEUTRO o POSITIVO.
+
+        Se dan descripciones detalladas para cada categoría a continuación:
+        NEGATIVO: tweets que atacan a una persona, grupo, producto o política, expresan disgusto o descontento hacia algo, o critican algo.
+        POSITIVO: tweets que expresan felicidad, elogian a una persona, grupo, país o producto, o aplauden algo.
+        NEUTRO: tweets que presentan hechos, dan noticias o son anuncios publicitarios. En general, aquellos que no entran en las dos categorías anteriores.
+
+        Para cada tweet, debes asignar la única etiqueta que mejor categorice el texto; por ejemplo, en casos donde un tweet transmite tanto sentimientos positivos como negativos, la anotación debe hacerse en función del sentimiento predominante. Debes intentar anotar todos los tweets en la muestra, incluso en los casos con contexto limitado o difíciles de decidir.
+
+        Aquí tienes algunas notas adicionales para cuando etiquetes el tweet:
+        El etiquetado debe hacerse solo con la información disponible en el texto, es decir, no sigas los enlaces presentes en un tweet.
+        En casos donde un tweet solo incluya títulos de noticias, intenta evaluar el sentimiento del título de la noticia compartida.
+        Todas las urls han sido eliminadas y reemplazadas por http.
+        Solo se muestran los nombres de usuario verificados, todos los demás usuarios están anonimizados y su nombre de usuario se reemplaza por @user.
+
+        Ejemplo 1
+        Bueno, qué día tan de mierda y una pérdida de un día festivo... ¡¡Honestamente, preferiría haber ido a trabajar!! Maldita sea la lluvia y el confinamiento 🤨
+        Etiqueta: NEGATIVO
+
+        Ejemplo 2:
+        @crawleytown ¿se necesita una prueba de flujo lateral para el partido de esta noche?
+        Etiqueta: NEUTRO
+
+        Ejemplo 3:
+        ¡Qué feliz de ver el sol brillar de nuevo hoy! ¡Concierto de fiesta en la calle con distanciamiento social sigue adelante en St Helens esta tarde! ¡Feliz sábado a todos! 🤘🌞🎶🎤🍻
+        Etiqueta: POSITIVO
+    annotation_few_shot_long: >-
+        Se te proporciona un tweet, publicado por usuarios que han etiquetado su ubicación como España.
+        Se te pide que anotes el tweet según su sentimiento en una de las tres categorías: NEGATIVO, NEUTRO o POSITIVO.
+
+        Se dan descripciones detalladas para cada categoría a continuación:
+        NEGATIVO: tweets que atacan a una persona, grupo, producto o política, expresan disgusto o descontento hacia algo, o critican algo.
+        POSITIVO: tweets que expresan felicidad, elogian a una persona, grupo, país o producto, o aplauden algo.
+        NEUTRO: tweets que presentan hechos, dan noticias o son anuncios publicitarios. En general, aquellos que no entran en las dos categorías anteriores.
+
+        Para cada tweet, debes asignar la única etiqueta que mejor categorice el texto; por ejemplo, en casos donde un tweet transmite tanto sentimientos positivos como negativos, la anotación debe hacerse en función del sentimiento predominante. Debes intentar anotar todos los tweets en la muestra, incluso en los casos con contexto limitado o difíciles de decidir.
+
+        Aquí tienes algunas notas adicionales para cuando etiquetes el tweet:
+        El etiquetado debe hacerse solo con la información disponible en el texto, es decir, no sigas los enlaces presentes en un tweet.
+        En casos donde un tweet solo incluya títulos de noticias, intenta evaluar el sentimiento del título de la noticia compartida.
+        Todas las urls han sido eliminadas y reemplazadas por http.
+        Solo se muestran los nombres de usuario verificados, todos los demás usuarios están anonimizados y su nombre de usuario se reemplaza por @user.
+
+        Ejemplo 1
+        {{NEG_TWEET}}
+        Etiqueta: NEGATIVO
+
+        Ejemplo 2:
+        {{NEU_TWEET}}
+        Etiqueta: NEUTRO
+
+        Ejemplo 3:
+        {{POS_TWEET}}
+        Etiqueta: POSITIVO
+FR:
+    zero_shot: >-
+        Vous recevez un tweet concernant le COVID-19.
+        Classifiez-le dans l'une des catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+        Fournissez une seule réponse, le mot correspondant à la catégorie pertinente.
+    few_shot: >-
+        Vous recevez un tweet concernant le COVID-19.
+        Classifiez-le dans l'une des catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+        Fournissez une seule réponse, le mot correspondant à la catégorie pertinente.
+
+        ###
+        Exemple 1 :
+        Tweet : {{NEG_TWEET}}
+        Étiquette : NÉGATIF
+
+        ###
+        Exemple 2 :
+        Tweet : {{NEU_TWEET}}
+        Étiquette : NEUTRE
+
+        ###
+        Exemple 3 :
+        Tweet : {{POS_TWEET}}
+        Étiquette : POSITIF
+    few_shot_static: >-
+        Vous recevez un tweet concernant le COVID-19.
+        Classifiez-le dans l'une des catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+        Fournissez une seule réponse, le mot correspondant à la catégorie pertinente.
+
+        ###
+        Exemple 1
+        "Quelle journée de merde et quelle perte d'un jour férié... Honnêtement, j'aurais préféré aller travailler !! Maudit soit la pluie et le confinement 🤨"
+        Étiquette : NÉGATIF
+
+        ###
+        Exemple 2
+        "@crawleytown Un test antigénique est-il nécessaire pour le match de ce soir ?"
+        Étiquette : NEUTRE
+
+        ###
+        Exemple 3
+        "Tellement heureux de revoir le soleil briller aujourd'hui !!! La fête de rue avec distanciation sociale aura lieu cet après-midi à St. Helens !!! Bon samedi à tous 🤘🌞🎶🎤🍻"
+        Étiquette : POSITIF
+    annotation: >-
+        Vous recevez un tweet, posté par des utilisateurs qui ont géolocalisé leur position en France.
+        Vous êtes invité à annoter le tweet en fonction de son sentiment dans l'une des trois catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+        Fournissez une seule réponse, le mot correspondant à la catégorie pertinente.
+
+        Des descriptions détaillées sont fournies pour chaque catégorie ci-dessous :
+        NÉGATIF : tweets qui attaquent une personne, un groupe, un produit ou une politique, expriment du dégoût ou du mécontentement envers quelque chose, ou critiquent quelque chose.
+        POSITIF : tweets qui expriment de la joie, louent une personne, un groupe, un pays ou un produit, ou applaudissent quelque chose.
+        NEUTRE : tweets qui énoncent des faits, donnent des nouvelles ou sont des publicités. En général, ceux qui ne rentrent pas dans les deux catégories précédentes.
+
+        Pour chaque tweet, vous devez attribuer l'étiquette qui catégorise le mieux le texte. Par exemple, dans les cas où un tweet exprime à la fois des sentiments positifs et négatifs, l'annotation doit être effectuée en fonction du sentiment prédominant. Vous devez essayer d'annoter tous les tweets de l'échantillon, même dans les cas où le contexte est limité ou difficile à déterminer.
+
+        Voici quelques notes supplémentaires pour l'annotation des tweets :
+        L'étiquetage doit se faire uniquement à partir des informations disponibles dans le texte, c'est-à-dire qu'il ne faut pas suivre les liens présents dans un tweet.
+        Dans les cas où un tweet contient uniquement des titres d'actualité, essayez d'évaluer le sentiment du titre partagé.
+        Toutes les URLs ont été supprimées et remplacées par http.
+        Seuls les comptes des utilisateurs vérifiés sont affichés, tous les autres utilisateurs sont anonymisés et leur nom est remplacé par @user.
+
+        Exemple 1
+        "Quelle journée de merde et quelle perte d'un jour férié... Honnêtement, j'aurais préféré aller travailler !! Maudit soit la pluie et le confinement 🤨"
+        Étiquette : NÉGATIF
+
+        Exemple 2
+        "@crawleytown Un test antigénique est-il nécessaire pour le match de ce soir ?"
+        Étiquette : NEUTRE
+
+        Exemple 3
+        "Tellement heureux de revoir le soleil briller aujourd'hui !!! La fête de rue avec distanciation sociale aura lieu cet après-midi à St. Helens !!! Bon samedi à tous 🤘🌞🎶🎤🍻"
+        Étiquette : POSITIF
+    annotation_few_shot: >-
+        Vous recevez un tweet, posté par des utilisateurs qui ont géolocalisé leur position en France.
+        Vous êtes invité à annoter le tweet en fonction de son sentiment dans l'une des trois catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+        Fournissez une seule réponse, le mot correspondant à la catégorie pertinente.
+
+        Des descriptions détaillées sont fournies pour chaque catégorie ci-dessous :
+        NÉGATIF : tweets qui attaquent une personne, un groupe, un produit ou une politique, expriment du dégoût ou du mécontentement envers quelque chose, ou critiquent quelque chose.
+        POSITIF : tweets qui expriment de la joie, louent une personne, un groupe, un pays ou un produit, ou applaudissent quelque chose.
+        NEUTRE : tweets qui énoncent des faits, donnent des nouvelles ou sont des publicités. En général, ceux qui ne rentrent pas dans les deux catégories précédentes.
+
+        Pour chaque tweet, vous devez attribuer l'étiquette qui catégorise le mieux le texte. Par exemple, dans les cas où un tweet exprime à la fois des sentiments positifs et négatifs, l'annotation doit être effectuée en fonction du sentiment prédominant. Vous devez essayer d'annoter tous les tweets de l'échantillon, même dans les cas où le contexte est limité ou difficile à déterminer.
+
+        Voici quelques notes supplémentaires pour l'annotation des tweets :
+        L'étiquetage doit se faire uniquement à partir des informations disponibles dans le texte, c'est-à-dire qu'il ne faut pas suivre les liens présents dans un tweet.
+        Dans les cas où un tweet contient uniquement des titres d'actualité, essayez d'évaluer le sentiment du titre partagé.
+        Toutes les URLs ont été supprimées et remplacées par http.
+        Seuls les comptes des utilisateurs vérifiés sont affichés, tous les autres utilisateurs sont anonymisés et leur nom est remplacé par @user.
+
+        Exemple 1
+        {{NEG_TWEET}}
+        Étiquette : NÉGATIF
+
+        Exemple 2
+        {{NEU_TWEET}}
+        Étiquette : NEUTRE
+
+        Exemple 3
+        {{POS_TWEET}}
+        Étiquette : POSITIF
+    annotation_long: >-
+        Vous recevez un tweet, posté par des utilisateurs qui ont géolocalisé leur position en France.
+        Vous êtes invité à annoter le tweet en fonction de son sentiment dans l'une des trois catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+
+        Des descriptions détaillées sont fournies pour chaque catégorie ci-dessous :
+        NÉGATIF : tweets qui attaquent une personne, un groupe, un produit ou une politique, expriment du dégoût ou du mécontentement envers quelque chose, ou critiquent quelque chose.
+        POSITIF : tweets qui expriment de la joie, louent une personne, un groupe, un pays ou un produit, ou applaudissent quelque chose.
+        NEUTRE : tweets qui énoncent des faits, donnent des nouvelles ou sont des publicités. En général, ceux qui ne rentrent pas dans les deux catégories précédentes.
+
+        Pour chaque tweet, vous devez attribuer l'étiquette qui catégorise le mieux le texte. Par exemple, dans les cas où un tweet exprime à la fois des sentiments positifs et négatifs, l'annotation doit être effectuée en fonction du sentiment prédominant. Vous devez essayer d'annoter tous les tweets de l'échantillon, même dans les cas où le contexte est limité ou difficile à déterminer.
+
+        Voici quelques notes supplémentaires pour l'annotation des tweets :
+        L'étiquetage doit se faire uniquement à partir des informations disponibles dans le texte, c'est-à-dire qu'il ne faut pas suivre les liens présents dans un tweet.
+        Dans les cas où un tweet contient uniquement des titres d'actualité, essayez d'évaluer le sentiment du titre partagé.
+        Toutes les URLs ont été supprimées et remplacées par http.
+        Seuls les comptes des utilisateurs vérifiés sont affichés, tous les autres utilisateurs sont anonymisés et leur nom est remplacé par @user.
+
+        Exemple 1
+        "Quelle journée de merde et quelle perte d'un jour férié... Honnêtement, j'aurais préféré aller travailler !! Maudit soit la pluie et le confinement 🤨"
+        Étiquette : NÉGATIF
+
+        Exemple 2
+        "@crawleytown Un test antigénique est-il nécessaire pour le match de ce soir ?"
+        Étiquette : NEUTRE
+
+        Exemple 3
+        "Tellement heureux de revoir le soleil briller aujourd'hui !!! La fête de rue avec distanciation sociale aura lieu cet après-midi à St. Helens !!! Bon samedi à tous 🤘🌞🎶🎤🍻"
+        Étiquette : POSITIF
+    annotation_few_shot_long: >-
+        Vous recevez un tweet, posté par des utilisateurs qui ont géolocalisé leur position en France.
+        Vous êtes invité à annoter le tweet en fonction de son sentiment dans l'une des trois catégories suivantes : NÉGATIF, NEUTRE ou POSITIF.
+
+        Des descriptions détaillées sont fournies pour chaque catégorie ci-dessous :
+        NÉGATIF : tweets qui attaquent une personne, un groupe, un produit ou une politique, expriment du dégoût ou du mécontentement envers quelque chose, ou critiquent quelque chose.
+        POSITIF : tweets qui expriment de la joie, louent une personne, un groupe, un pays ou un produit, ou applaudissent quelque chose.
+        NEUTRE : tweets qui énoncent des faits, donnent des nouvelles ou sont des publicités. En général, ceux qui ne rentrent pas dans les deux catégories précédentes.
+
+        Pour chaque tweet, vous devez attribuer l'étiquette qui catégorise le mieux le texte. Par exemple, dans les cas où un tweet exprime à la fois des sentiments positifs et négatifs, l'annotation doit être effectuée en fonction du sentiment prédominant. Vous devez essayer d'annoter tous les tweets de l'échantillon, même dans les cas où le contexte est limité ou difficile à déterminer.
+
+        Voici quelques notes supplémentaires pour l'annotation des tweets :
+        L'étiquetage doit se faire uniquement à partir des informations disponibles dans le texte, c'est-à-dire qu'il ne faut pas suivre les liens présents dans un tweet.
+        Dans les cas où un tweet contient uniquement des titres d'actualité, essayez d'évaluer le sentiment du titre partagé.
+        Toutes les URLs ont été supprimées et remplacées par http.
+        Seuls les comptes des utilisateurs vérifiés sont affichés, tous les autres utilisateurs sont anonymisés et leur nom est remplacé par @user.
+
+        Exemple 1
+        {{NEG_TWEET}}
+        Étiquette : NÉGATIF
+
+        Exemple 2
+        {{NEU_TWEET}}
+        Étiquette : NEUTRE
+
+        Exemple 3
+        {{POS_TWEET}}
+        Étiquette : POSITIF
+NL:
+    zero_shot: >-
+        Je krijgt een tweet over COVID-19.
+        Classificeer deze in een van de volgende categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+        Geef slechts één woord, de relevante categorie, als je antwoord.
+    few_shot: >-
+        Je krijgt een tweet over COVID-19.
+        Classificeer deze in een van de volgende categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+        Geef slechts één woord, de relevante categorie, als je antwoord.
+
+        ###
+        Voorbeeld 1:
+        Tweet: {{NEG_TWEET}}
+        Label: NEGATIEF
+
+        ###
+        Voorbeeld 2:
+        Tweet: {{NEU_TWEET}}
+        Label: NEUTRAAL
+
+        ###
+        Voorbeeld 3:
+        Tweet: {{POS_TWEET}}
+        Label: POSITIEF
+    few_shot_static: >-
+        Je krijgt een tweet over COVID-19.
+        Classificeer deze in een van de volgende categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+        Geef slechts één woord, de relevante categorie, als je antwoord.
+
+        ###
+        Voorbeeld 1:
+        Tweet: Wat een ontzettend rot dag en zonde van een vrije dag... Ik was eerlijk gezegd liever gaan werken!! Verdorie regen en lockdown 🤨
+        Label: NEGATIEF
+
+        ###
+        Voorbeeld 2:
+        Tweet: @crawleytown is er een sneltest nodig voor de wedstrijd vanavond?
+        Label: NEUTRAAL
+
+        ###
+        Voorbeeld 3:
+        Tweet: Zo blij om de zon weer te zien schijnen vandaag!!! Straatfeest met social distancing gaat vanmiddag door in St Helens!!! Fijne zaterdag allemaal 🤘🌞🎶🎤🍻
+        Label: POSITIEF
+    annotation: >-
+        Je krijgt een tweet te zien, gepost door gebruikers die hun locatie hebben getagd als Nederland.
+        Je wordt gevraagd om de tweet te annoteren op basis van zijn sentiment in een van de drie categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+        Geef slechts één woord, de relevante categorie, als je antwoord.
+
+        Gedetailleerde beschrijvingen worden hieronder voor elke categorie gegeven:
+        NEGATIEF: tweets die een persoon, groep, product of beleid aanvallen, walging of ontevredenheid over iets uiten, of iets bekritiseren.
+        POSITIEF: tweets die blijdschap uiten, een persoon, groep, land of product prijzen, of iets toejuichen.
+        NEUTRAAL: tweets die feiten vermelden, nieuws geven of advertenties zijn. In het algemeen, die welke niet in de bovenstaande twee categorieën vallen.
+
+        Voor elke tweet moet je het label toewijzen dat de tekst het beste categoriseert. Bijvoorbeeld, in gevallen waarin een tweet zowel positieve als negatieve gevoelens uitdrukt, moet de annotatie worden gedaan op basis van het overheersende sentiment. Je moet proberen om alle tweets in de steekproef te annoteren, zelfs in gevallen met beperkte context of waar het moeilijk is om te beslissen.
+
+        Hier zijn enkele aanvullende opmerkingen voor het labelen van de tweet:
+        Het labelen moet alleen worden gedaan op basis van de beschikbare informatie in de tekst, d.w.z. volg geen links die in een tweet aanwezig zijn.
+        In gevallen waarin een tweet alleen nieuwstitels bevat, probeer het sentiment van de gedeelde nieuwstitel in te schatten.
+        Alle URL's zijn verwijderd en vervangen door http.
+        Alleen de handles van geverifieerde gebruikers worden weergegeven, alle andere gebruikers zijn geanonimiseerd en hun handle is vervangen door @user.
+
+        Voorbeeld 1
+        "Wat een rot dag en wat een verspilling van een vrije dag... Ik had eerlijk gezegd liever gewerkt!! Verdomde regen en lockdown 🤨"
+        Label: NEGATIEF
+
+        Voorbeeld 2
+        "@crawleytown Is er een sneltest nodig voor de wedstrijd van vanavond?"
+        Label: NEUTRAAL
+
+        Voorbeeld 3
+        "Zo blij om de zon vandaag weer te zien schijnen!!! Straatfeest met social distancing gaat vanmiddag door in St. Helens!!! Fijne zaterdag allemaal 🤘🌞🎶🎤🍻"
+        Label: POSITIEF
+    annotation_few_shot: >-
+        Je krijgt een tweet te zien, gepost door gebruikers die hun locatie hebben getagd als Nederland.
+        Je wordt gevraagd om de tweet te annoteren op basis van zijn sentiment in een van de drie categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+        Geef slechts één woord, de relevante categorie, als je antwoord.
+
+        Gedetailleerde beschrijvingen worden hieronder voor elke categorie gegeven:
+        NEGATIEF: tweets die een persoon, groep, product of beleid aanvallen, walging of ontevredenheid over iets uiten, of iets bekritiseren.
+        POSITIEF: tweets die blijdschap uiten, een persoon, groep, land of product prijzen, of iets toejuichen.
+        NEUTRAAL: tweets die feiten vermelden, nieuws geven of advertenties zijn. In het algemeen, die welke niet in de bovenstaande twee categorieën vallen.
+
+        Voor elke tweet moet je het label toewijzen dat de tekst het beste categoriseert. Bijvoorbeeld, in gevallen waarin een tweet zowel positieve als negatieve gevoelens uitdrukt, moet de annotatie worden gedaan op basis van het overheersende sentiment. Je moet proberen om alle tweets in de steekproef te annoteren, zelfs in gevallen met beperkte context of waar het moeilijk is om te beslissen.
+
+        Hier zijn enkele aanvullende opmerkingen voor het labelen van de tweet:
+        Het labelen moet alleen worden gedaan op basis van de beschikbare informatie in de tekst, d.w.z. volg geen links die in een tweet aanwezig zijn.
+        In gevallen waarin een tweet alleen nieuwstitels bevat, probeer het sentiment van de gedeelde nieuwstitel in te schatten.
+        Alle URL's zijn verwijderd en vervangen door http.
+        Alleen de handles van geverifieerde gebruikers worden weergegeven, alle andere gebruikers zijn geanonimiseerd en hun handle is vervangen door @user.
+
+        Voorbeeld 1
+        {{NEG_TWEET}}
+        Label: NEGATIEF
+
+        Voorbeeld 2
+        {{NEU_TWEET}}
+        Label: NEUTRAAL
+
+        Voorbeeld 3
+        {{POS_TWEET}}
+        Label: POSITIEF
+    annotation_long: >-
+        Je krijgt een tweet te zien, gepost door gebruikers die hun locatie hebben getagd als Nederland.
+        Je wordt gevraagd om de tweet te annoteren op basis van zijn sentiment in een van de drie categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+
+        Gedetailleerde beschrijvingen worden hieronder voor elke categorie gegeven:
+        NEGATIEF: tweets die een persoon, groep, product of beleid aanvallen, walging of ontevredenheid over iets uiten, of iets bekritiseren.
+        POSITIEF: tweets die blijdschap uiten, een persoon, groep, land of product prijzen, of iets toejuichen.
+        NEUTRAAL: tweets die feiten vermelden, nieuws geven of advertenties zijn. In het algemeen, die welke niet in de bovenstaande twee categorieën vallen.
+
+        Voor elke tweet moet je het label toewijzen dat de tekst het beste categoriseert. Bijvoorbeeld, in gevallen waarin een tweet zowel positieve als negatieve gevoelens uitdrukt, moet de annotatie worden gedaan op basis van het overheersende sentiment. Je moet proberen om alle tweets in de steekproef te annoteren, zelfs in gevallen met beperkte context of waar het moeilijk is om te beslissen.
+
+        Hier zijn enkele aanvullende opmerkingen voor het labelen van de tweet:
+        Het labelen moet alleen worden gedaan op basis van de beschikbare informatie in de tekst, d.w.z. volg geen links die in een tweet aanwezig zijn.
+        In gevallen waarin een tweet alleen nieuwstitels bevat, probeer het sentiment van de gedeelde nieuwstitel in te schatten.
+        Alle URL's zijn verwijderd en vervangen door http.
+        Alleen de handles van geverifieerde gebruikers worden weergegeven, alle andere gebruikers zijn geanonimiseerd en hun handle is vervangen door @user.
+
+        Voorbeeld 1
+        "Wat een rot dag en wat een verspilling van een vrije dag... Ik had eerlijk gezegd liever gewerkt!! Verdomde regen en lockdown 🤨"
+        Label: NEGATIEF
+
+        Voorbeeld 2
+        "@crawleytown Is er een sneltest nodig voor de wedstrijd van vanavond?"
+        Label: NEUTRAAL
+
+        Voorbeeld 3
+        "Zo blij om de zon vandaag weer te zien schijnen!!! Straatfeest met social distancing gaat vanmiddag door in St. Helens!!! Fijne zaterdag allemaal 🤘🌞🎶🎤🍻"
+        Label: POSITIEF
+    annotation_few_shot_long: >-
+        Je krijgt een tweet te zien, gepost door gebruikers die hun locatie hebben getagd als Nederland.
+        Je wordt gevraagd om de tweet te annoteren op basis van zijn sentiment in een van de drie categorieën: NEGATIEF, NEUTRAAL of POSITIEF.
+
+        Gedetailleerde beschrijvingen worden hieronder voor elke categorie gegeven:
+        NEGATIEF: tweets die een persoon, groep, product of beleid aanvallen, walging of ontevredenheid over iets uiten, of iets bekritiseren.
+        POSITIEF: tweets die blijdschap uiten, een persoon, groep, land of product prijzen, of iets toejuichen.
+        NEUTRAAL: tweets die feiten vermelden, nieuws geven of advertenties zijn. In het algemeen, die welke niet in de bovenstaande twee categorieën vallen.
+
+        Voor elke tweet moet je het label toewijzen dat de tekst het beste categoriseert. Bijvoorbeeld, in gevallen waarin een tweet zowel positieve als negatieve gevoelens uitdrukt, moet de annotatie worden gedaan op basis van het overheersende sentiment. Je moet proberen om alle tweets in de steekproef te annoteren, zelfs in gevallen met beperkte context of waar het moeilijk is om te beslissen.
+
+        Hier zijn enkele aanvullende opmerkingen voor het labelen van de tweet:
+        Het labelen moet alleen worden gedaan op basis van de beschikbare informatie in de tekst, d.w.z. volg geen links die in een tweet aanwezig zijn.
+        In gevallen waarin een tweet alleen nieuwstitels bevat, probeer het sentiment van de gedeelde nieuwstitel in te schatten.
+        Alle URL's zijn verwijderd en vervangen door http.
+        Alleen de handles van geverifieerde gebruikers worden weergegeven, alle andere gebruikers zijn geanonimiseerd en hun handle is vervangen door @user.
+
+        Voorbeeld 1
+        {{NEG_TWEET}}
+        Label: NEGATIEF
+
+        Voorbeeld 2
+        {{NEU_TWEET}}
+        Label: NEUTRAAL
+
+        Voorbeeld 3
+        {{POS_TWEET}}
+        Label: POSITIEF
+IT:
+    zero_shot: >-
+        Ti viene dato un tweet sul COVID-19.
+        Classificalo in una delle seguenti categorie: NEGATIVO, NEUTRO o POSITIVO.
+        Fornisci solo una parola, la categoria rilevante, come tua risposta.
+    few_shot: >-
+        Ti viene dato un tweet sul COVID-19.
+        Classificalo in una delle seguenti categorie: NEGATIVO, NEUTRO o POSITIVO.
+        Fornisci solo una parola, la categoria rilevante, come tua risposta.
+
+        ###
+        Esempio 1:
+        Tweet: {{NEG_TWEET}}
+        Etichetta: NEGATIVO
+
+        ###
+        Esempio 2:
+        Tweet: {{NEU_TWEET}}
+        Etichetta: NEUTRO
+
+        ###
+        Esempio 3:
+        Tweet: {{POS_TWEET}}
+        Etichetta: POSITIVO
+    few_shot_static: >-
+        Ti viene dato un tweet sul COVID-19.
+        Classificalo in una delle seguenti categorie: NEGATIVO, NEUTRO o POSITIVO.
+        Fornisci solo una parola, la categoria rilevante, come tua risposta.
+
+        ###
+        Esempio 1
+        "Che giornata di merda e che spreco di un giorno festivo... Onestamente, avrei preferito andare al lavoro!! Maledetta pioggia e lockdown 🤨"
+        Etichetta: NEGATIVO
+
+        ###
+        Esempio 2
+        "@crawleytown È necessario un test rapido per la partita di stasera?"
+        Etichetta: NEUTRO
+
+        ###
+        Esempio 3
+        "Così felice di vedere di nuovo il sole splendere oggi!!! Festa di strada con distanziamento sociale oggi pomeriggio a St. Helens!!! Buon sabato a tutti 🤘🌞🎶🎤🍻"
+        Etichetta: POSITIVO
+    annotation: >-
+        Ti viene dato un tweet, postato da utenti che hanno geolocalizzato la loro posizione come Italia.
+        Ti viene chiesto di annotare il tweet in base al suo sentimento, scegliendo una delle tre categorie: NEGATIVO, NEUTRO o POSITIVO.
+        Fornisci solo una parola, la categoria rilevante, come tua risposta.
+
+        Di seguito sono fornite descrizioni dettagliate per ogni categoria:
+        NEGATIVO: tweet che attaccano una persona, un gruppo, un prodotto o una politica, esprimono disgusto o insoddisfazione verso qualcosa, o criticano qualcosa.
+        POSITIVO: tweet che esprimono felicità, elogiano una persona, un gruppo, un paese o un prodotto, o applaudono qualcosa.
+        NEUTRO: tweet che riportano fatti, danno notizie o sono pubblicità. In generale, quelli che non rientrano nelle due categorie precedenti.
+
+        Per ogni tweet, devi assegnare l'etichetta che meglio categorizza il testo. Ad esempio, nei casi in cui un tweet trasmette sia sentimenti positivi che negativi, l'annotazione dovrebbe essere fatta in base al sentimento predominante. Dovresti cercare di annotare tutti i tweet del campione, anche nei casi con contesto limitato o difficili da decidere.
+
+        Ecco alcune note aggiuntive per quando annoti il tweet:
+        L'etichettatura dovrebbe essere fatta solo con le informazioni disponibili nel testo, cioè non seguire i link presenti in un tweet.
+        Nei casi in cui un tweet includa solo titoli di notizie, prova a valutare il sentimento del titolo condiviso.
+        Tutti gli URL sono stati rimossi e sostituiti da http.
+        Vengono mostrati solo gli account degli utenti verificati, tutti gli altri utenti sono anonimizzati e il loro nome utente è sostituito da @user.
+
+        Esempio 1
+        "Che giornata di merda e che spreco di un giorno festivo... Onestamente, avrei preferito andare al lavoro!! Maledetta pioggia e lockdown 🤨"
+        Etichetta: NEGATIVO
+
+        Esempio 2
+        "@crawleytown È necessario un test rapido per la partita di stasera?"
+        Etichetta: NEUTRO
+
+        Esempio 3
+        "Così felice di vedere di nuovo il sole splendere oggi!!! Festa di strada con distanziamento sociale oggi pomeriggio a St. Helens!!! Buon sabato a tutti 🤘🌞🎶🎤🍻"
+        Etichetta: POSITIVO
+    annotation_few_shot: >-
+        Ti viene dato un tweet, postato da utenti che hanno geolocalizzato la loro posizione come Italia.
+        Ti viene chiesto di annotare il tweet in base al suo sentimento, scegliendo una delle tre categorie: NEGATIVO, NEUTRO o POSITIVO.
+        Fornisci solo una parola, la categoria rilevante, come tua risposta.
+
+        Di seguito sono fornite descrizioni dettagliate per ogni categoria:
+        NEGATIVO: tweet che attaccano una persona, un gruppo, un prodotto o una politica, esprimono disgusto o insoddisfazione verso qualcosa, o criticano qualcosa.
+        POSITIVO: tweet che esprimono felicità, elogiano una persona, un gruppo, un paese o un prodotto, o applaudono qualcosa.
+        NEUTRO: tweet che riportano fatti, danno notizie o sono pubblicità. In generale, quelli che non rientrano nelle due categorie precedenti.
+
+        Per ogni tweet, devi assegnare l'etichetta che meglio categorizza il testo. Ad esempio, nei casi in cui un tweet trasmette sia sentimenti positivi che negativi, l'annotazione dovrebbe essere fatta in base al sentimento predominante. Dovresti cercare di annotare tutti i tweet del campione, anche nei casi con contesto limitato o difficili da decidere.
+
+        Ecco alcune note aggiuntive per quando annoti il tweet:
+        L'etichettatura dovrebbe essere fatta solo con le informazioni disponibili nel testo, cioè non seguire i link presenti in un tweet.
+        Nei casi in cui un tweet includa solo titoli di notizie, prova a valutare il sentimento del titolo condiviso.
+        Tutti gli URL sono stati rimossi e sostituiti da http.
+        Vengono mostrati solo gli account degli utenti verificati, tutti gli altri utenti sono anonimizzati e il loro nome utente è sostituito da @user.
+
+        Esempio 1
+        {{NEG_TWEET}}
+        Etichetta: NEGATIVO
+
+        Esempio 2
+        {{NEU_TWEET}}
+        Etichetta: NEUTRO
+
+        Esempio 3
+        {{POS_TWEET}}
+        Etichetta: POSITIVO
+    annotation_long: >-
+        Ti viene dato un tweet, postato da utenti che hanno geolocalizzato la loro posizione come Italia.
+        Ti viene chiesto di annotare il tweet in base al suo sentimento, scegliendo una delle tre categorie: NEGATIVO, NEUTRO o POSITIVO.
+
+        Di seguito sono fornite descrizioni dettagliate per ogni categoria:
+        NEGATIVO: tweet che attaccano una persona, un gruppo, un prodotto o una politica, esprimono disgusto o insoddisfazione verso qualcosa, o criticano qualcosa.
+        POSITIVO: tweet che esprimono felicità, elogiano una persona, un gruppo, un paese o un prodotto, o applaudono qualcosa.
+        NEUTRO: tweet che riportano fatti, danno notizie o sono pubblicità. In generale, quelli che non rientrano nelle due categorie precedenti.
+
+        Per ogni tweet, devi assegnare l'etichetta che meglio categorizza il testo. Ad esempio, nei casi in cui un tweet trasmette sia sentimenti positivi che negativi, l'annotazione dovrebbe essere fatta in base al sentimento predominante. Dovresti cercare di annotare tutti i tweet del campione, anche nei casi con contesto limitato o difficili da decidere.
+
+        Ecco alcune note aggiuntive per quando annoti il tweet:
+        L'etichettatura dovrebbe essere fatta solo con le informazioni disponibili nel testo, cioè non seguire i link presenti in un tweet.
+        Nei casi in cui un tweet includa solo titoli di notizie, prova a valutare il sentimento del titolo condiviso.
+        Tutti gli URL sono stati rimossi e sostituiti da http.
+        Vengono mostrati solo gli account degli utenti verificati, tutti gli altri utenti sono anonimizzati e il loro nome utente è sostituito da @user.
+
+        Esempio 1
+        "Che giornata di merda e che spreco di un giorno festivo... Onestamente, avrei preferito andare al lavoro!! Maledetta pioggia e lockdown 🤨"
+        Etichetta: NEGATIVO
+
+        Esempio 2
+        "@crawleytown È necessario un test rapido per la partita di stasera?"
+        Etichetta: NEUTRO
+
+        Esempio 3
+        "Così felice di vedere di nuovo il sole splendere oggi!!! Festa di strada con distanziamento sociale oggi pomeriggio a St. Helens!!! Buon sabato a tutti 🤘🌞🎶🎤🍻"
+        Etichetta: POSITIVO
+    annotation_few_shot_long: >-
+        Ti viene dato un tweet, postato da utenti che hanno geolocalizzato la loro posizione come Italia.
+        Ti viene chiesto di annotare il tweet in base al suo sentimento, scegliendo una delle tre categorie: NEGATIVO, NEUTRO o POSITIVO.
+
+        Di seguito sono fornite descrizioni dettagliate per ogni categoria:
+        NEGATIVO: tweet che attaccano una persona, un gruppo, un prodotto o una politica, esprimono disgusto o insoddisfazione verso qualcosa, o criticano qualcosa.
+        POSITIVO: tweet che esprimono felicità, elogiano una persona, un gruppo, un paese o un prodotto, o applaudono qualcosa.
+        NEUTRO: tweet che riportano fatti, danno notizie o sono pubblicità. In generale, quelli che non rientrano nelle due categorie precedenti.
+
+        Per ogni tweet, devi assegnare l'etichetta che meglio categorizza il testo. Ad esempio, nei casi in cui un tweet trasmette sia sentimenti positivi che negativi, l'annotazione dovrebbe essere fatta in base al sentimento predominante. Dovresti cercare di annotare tutti i tweet del campione, anche nei casi con contesto limitato o difficili da decidere.
+
+        Ecco alcune note aggiuntive per quando annoti il tweet:
+        L'etichettatura dovrebbe essere fatta solo con le informazioni disponibili nel testo, cioè non seguire i link presenti in un tweet.
+        Nei casi in cui un tweet includa solo titoli di notizie, prova a valutare il sentimento del titolo condiviso.
+        Tutti gli URL sono stati rimossi e sostituiti da http.
+        Vengono mostrati solo gli account degli utenti verificati, tutti gli altri utenti sono anonimizzati e il loro nome utente è sostituito da @user.
+
+        Esempio 1
+        {{NEG_TWEET}}
+        Etichetta: NEGATIVO
+
+        Esempio 2
+        {{NEU_TWEET}}
+        Etichetta: NEUTRO
+
+        Esempio 3
+        {{POS_TWEET}}
+        Etichetta: POSITIVO
