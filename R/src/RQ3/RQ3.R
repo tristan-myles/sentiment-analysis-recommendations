@@ -677,18 +677,14 @@ cgpt_cost_df <- cgpt_cost_df |>
     Output = completion_tokens, Cost = cost_usd
   )
 
-# Paper number format: space thousands separator, 2 dp on the Total row
-format_tokens <- function(x, prompt) {
-  ifelse(prompt == "Total",
-    formatC(x, format = "f", digits = 2, big.mark = " "),
-    formatC(x, format = "f", digits = 0, big.mark = " ")
-  )
+format_tokens <- function(x) {
+  formatC(x, format = "f", digits = 0, big.mark = " ")
 }
 
 cgpt_cost_df <- cgpt_cost_df |>
   mutate(
-    Input = format_tokens(Input, Prompt),
-    Output = format_tokens(Output, Prompt),
+    Input = format_tokens(Input),
+    Output = format_tokens(Output),
     Cost = sprintf("%.2f", Cost)
   )
 
