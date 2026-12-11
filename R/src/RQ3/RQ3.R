@@ -655,8 +655,8 @@ cgpt_prompt_order <- c(
 cgpt_cost_df <- cgpt_cost_df |>
   ungroup() |>
   mutate(
-    english = str_detect(prompt, "\\[en\\]$"),
-    prompt_base = str_remove(prompt, "\\[en\\]$")
+    english = str_detect(prompt, " ?\\[en\\]$"),
+    prompt_base = str_remove(prompt, " ?\\[en\\]$")
   ) |>
   arrange(match(prompt_base, cgpt_prompt_order), english) |>
   select(-english, -prompt_base)
