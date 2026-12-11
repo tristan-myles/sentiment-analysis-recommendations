@@ -455,7 +455,7 @@ mean_model_reduced_length <- mean_model_reduced_length |>
     ),
     language = factor(language,
       levels = c("english", "native"),
-      labels = c("English", "Native")
+      labels = c("English", "Country-specific")
     ),
     prompt_class = factor(prompt_class,
       levels = c("unrestricted_annotation", "annotation", "few_shot", "zero_shot"),
