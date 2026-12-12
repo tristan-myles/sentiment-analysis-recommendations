@@ -455,7 +455,7 @@ mean_model_reduced_length <- mean_model_reduced_length |>
     ),
     language = factor(language,
       levels = c("english", "native"),
-      labels = c("English", "Native")
+      labels = c("English", "Country-specific")
     ),
     prompt_class = factor(prompt_class,
       levels = c("unrestricted_annotation", "annotation", "few_shot", "zero_shot"),
@@ -655,8 +655,8 @@ cgpt_prompt_order <- c(
 cgpt_cost_df <- cgpt_cost_df |>
   ungroup() |>
   mutate(
-    english = str_detect(prompt, "\\[en\\]$"),
-    prompt_base = str_remove(prompt, "\\[en\\]$")
+    english = str_detect(prompt, " ?\\[en\\]$"),
+    prompt_base = str_remove(prompt, " ?\\[en\\]$")
   ) |>
   arrange(match(prompt_base, cgpt_prompt_order), english) |>
   select(-english, -prompt_base)
@@ -677,18 +677,14 @@ cgpt_cost_df <- cgpt_cost_df |>
     Output = completion_tokens, Cost = cost_usd
   )
 
-# Paper number format: space thousands separator, 2 dp on the Total row
-format_tokens <- function(x, prompt) {
-  ifelse(prompt == "Total",
-    formatC(x, format = "f", digits = 2, big.mark = " "),
-    formatC(x, format = "f", digits = 0, big.mark = " ")
-  )
+format_tokens <- function(x) {
+  formatC(x, format = "f", digits = 0, big.mark = " ")
 }
 
 cgpt_cost_df <- cgpt_cost_df |>
   mutate(
-    Input = format_tokens(Input, Prompt),
-    Output = format_tokens(Output, Prompt),
+    Input = format_tokens(Input),
+    Output = format_tokens(Output),
     Cost = sprintf("%.2f", Cost)
   )
 

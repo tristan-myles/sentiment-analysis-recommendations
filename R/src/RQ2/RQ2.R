@@ -46,7 +46,7 @@ scores_prompt_lang_df <- scores_df |>
       "Not English"
     ),
     prompt_lang = ifelse(country == "UK", "English", prompt_lang),
-    prompt = str_replace(prompt, "\\[en]", "")
+    prompt = str_replace(prompt, " ?\\[en]", "")
   )
 
 # *--------------------------------- Figures ----------------------------------*
@@ -269,7 +269,7 @@ scores_fold_df <- scores_fold_df |>
       "Not English"
     ),
     prompt_lang = ifelse(country == "UK", "English", prompt_lang),
-    prompt_short = str_replace(prompt, "\\[en]", ""),
+    prompt_short = str_replace(prompt, " ?\\[en]", ""),
     static = ifelse(grepl("Zero|static", prompt, TRUE), "static", "dynamic"),
     prompt_base = str_replace(prompt, " \\(static\\)", ""),
     prompt_base = str_replace(prompt_base, " \\(dynamic\\)", "")
@@ -306,7 +306,7 @@ repeat_run_df <- repeat_run_df |>
       "Not English"
     ),
     prompt_lang = ifelse(country == "UK", "English", prompt_lang),
-    prompt_short = str_replace(prompt, "\\[en]", ""),
+    prompt_short = str_replace(prompt, " ?\\[en]", ""),
     static = ifelse(grepl("Zero|static", prompt, TRUE), "static", "dynamic"),
     prompt_base = str_replace(prompt, " \\(static\\)", ""),
     prompt_base = str_replace(prompt_base, " \\(dynamic\\)", "")

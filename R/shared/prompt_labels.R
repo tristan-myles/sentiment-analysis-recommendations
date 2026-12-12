@@ -6,7 +6,7 @@ map_prompt_label <- function(df) {
     mutate(
       prompt = case_when(
         prompt == "zero_shot" ~ "Zero-shot",
-        prompt == "zero_shot_english" ~ "Zero-shot[en]",
+        prompt == "zero_shot_english" ~ "Zero-shot [en]",
         prompt == "few_shot_static" ~ "Few-shot (static)",
         prompt == "few_shot_static_english" ~ "Few-shot (static)[en]",
         prompt == "few_shot" ~ "Few-shot (dynamic)",
